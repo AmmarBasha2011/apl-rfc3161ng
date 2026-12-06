@@ -1,0 +1,20 @@
+{
+  "name": "rfc3161ng",
+  "package": "rfc3161ng",
+  "version": "1.0.0",
+  "title": "مكتبة rfc3161ng — مكتبة rfc3161ng للغة APL للغة APL",
+  "description": "مكتبة rfc3161ng للغة APL. كلمات عربية للغة APL تلف حزمة rfc3161ng.",
+  "entry": "rfc3161ng_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rfc3161ng"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rfc3161ng"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rfc3161ng"
+}
